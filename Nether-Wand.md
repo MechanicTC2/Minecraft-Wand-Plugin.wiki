@@ -8,6 +8,8 @@ Left-click makes the portal in a north/south direction.
 
 Right-click makes the portal in a east/west direction.
 
+## Command
+
 To get the Nether Wand in your inventory, type in the following command:
 
 ```
