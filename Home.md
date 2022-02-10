@@ -1,6 +1,6 @@
 # Welcome to the Minecraft-Plugins-v1 wiki!
 
-Plugin Version: 1.6.0
+Plugin Version: 1.0.0
 
 Plugin Creator: MechanicTC2 (TheDeadRinga)
 
