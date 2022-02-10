@@ -8,7 +8,7 @@ Left-click makes the portal in a north/south direction.
 
 Right-click makes the portal in a east/west direction.
 
-## Command
+## Commands
 
 To get the Nether Wand in your inventory, type in the following command:
 
@@ -17,3 +17,11 @@ To get the Nether Wand in your inventory, type in the following command:
 ```
 
 "netherwand" is not case sensitive.
+
+To create a Nether Portal, type in the follow command into the MC Chat:
+
+```
+/player portal createnetherportal
+```
+
+"portal" and "createnetherportal" are not case sensitive.
